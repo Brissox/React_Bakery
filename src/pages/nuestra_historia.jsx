@@ -2,7 +2,6 @@ import React from "react";
 
 function nuestra_historia() {
   return (
-<main>
 <section class="container-fluid my-5">
   <h2 class="text-center mb-5">Nuestra Historia</h2>
   <div class="timeline">
@@ -22,7 +21,7 @@ el sello que distinguió a la pastelería frente a otros negocios del rubro.</p>
 
       <div class="timeline-item right">
         <div class="image">
-          <img src="assets/img/Sobre-nosotros/record.jpeg" alt="Record Guinness" class="img-fluid rounded">
+          <img src="assets/img/Sobre-nosotros/record.jpeg" alt="Record Guinness" class="img-fluid rounded"/>
         </div>
         <div class="content1">
           <h4>1995 – Récord Guinness</h4>
@@ -48,13 +47,13 @@ el sello que distinguió a la pastelería frente a otros negocios del rubro.</p>
             el bienestar de sus clientes.</p>
         </div>
         <div class="image">
-          <img src="assets/img/Sobre-nosotros/p_postres.jpg" alt="exp_cat" class="img-fluid rounded">
+          <img src="assets/img/Sobre-nosotros/p_postres.jpg" alt="exp_cat" class="img-fluid rounded"/>
         </div>
       </div>
 
       <div class="timeline-item right">
         <div class="image">
-          <img src="assets/img/Sobre-nosotros/prep.jpg" alt="prep" class="img-fluid rounded">
+          <img src="assets/img/Sobre-nosotros/prep.jpg" alt="prep" class="img-fluid rounded"/>
         </div>
 
         <div class="content1">
@@ -80,14 +79,14 @@ el sello que distinguió a la pastelería frente a otros negocios del rubro.</p>
             de lado la tradición.</p>
         </div>
         <div class="image">
-          <img src="assets/img/Sobre-nosotros/e-comerce.png" alt="ecom" class="img-fluid rounded">
+          <img src="assets/img/Sobre-nosotros/e-comerce.png" alt="ecom" class="img-fluid rounded"/>
         </div>
 
       </div>
 
       <div class="timeline-item right">
         <div class="image">
-          <img src="assets/img/Sobre-nosotros/torta_50a.png" alt="50a" class="img-fluid rounded">
+          <img src="assets/img/Sobre-nosotros/torta_50a.png" alt="50a" class="img-fluid rounded"/>
         </div>
 
         <div class="content1">
@@ -105,8 +104,7 @@ el sello que distinguió a la pastelería frente a otros negocios del rubro.</p>
   </div>
   </div>
 </section>
-</main>
-
-
 
 ) }
+
+export default nuestra_historia;

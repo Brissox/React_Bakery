@@ -4,7 +4,7 @@ function edit_perfil() {
   return (
     <main class="flex-grow-1 d-flex align-items-center justify-content-center py-5">
 
-        <div class="card shadow-sm p-4" style="width: 100%; max-width: 500px;">
+        <div class="card shadow-sm p-4">
 
             <h2 class="text-center mb-4"><i class="bi-person-circle"></i> Editar Perfil</h2>
 
@@ -58,3 +58,5 @@ function edit_perfil() {
 
 
 ) }
+
+   export default edit_perfil;

@@ -3,10 +3,9 @@ import React from "react";
 function registrar() {
   return (
    
-  <main class="flex-grow-1 d-flex align-items-center justify-content-center"
-    style="background-image: url('assets/img/fondo/pasteleriaoutside.jpg'); background-size: cover; background-position: center;">
+  <main class="flex-grow-1 d-flex align-items-center justify-content-center">
 
-    <div class="bg-dark bg-opacity-50 p-5 rounded text-white w-100" style="max-width: 450px;">
+    <div class="bg-dark bg-opacity-50 p-5 rounded text-white w-100" >
 
      
       <h1 class="mb-4 text-center">Registro</h1>
@@ -53,6 +52,6 @@ function registrar() {
 
 
     
-    
-    
     ) }
+
+export default registrar;

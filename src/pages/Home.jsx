@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 function Main() {
   return (
@@ -23,9 +24,9 @@ function Main() {
               recíbelo en la comodidad de tu hogar
             </p>
             <div className="text-center">
-              <a href="register.html" className="btn btn-color btn-lg">
+              <Link to="/registrar" className="btn btn-color btn-lg">
                 Registrarse
-              </a>
+              </Link>
             </div>
           </div>
         </div>

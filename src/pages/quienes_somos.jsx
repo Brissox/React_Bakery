@@ -2,8 +2,7 @@ import React from "react";
 
 function QuienesSomos() {
   return (
- <div class="w-100"
-    style="background: url('assets/img/Sobre-nosotros/pasteleria.jpg') center/cover no-repeat; height: 100vh;">
+ <div class="w-100">
     <div class="hero">
       <h1>Quiénes Somos</h1>
     </div>
@@ -28,3 +27,5 @@ function QuienesSomos() {
   </div>
 
    ) }
+
+   export default QuienesSomos;

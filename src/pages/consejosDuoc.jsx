@@ -2,7 +2,7 @@ import React from "react";
 
 function consejosDUOC() {
   return ( 
-    <div class="w-100" style="background: url('assets/img/fondo/real.jpg') center/cover no-repeat; height: 100vh;">
+    <div class="w-100" >
 
         <div class="hero">
             <h1 class="text-white"> Consejos Alumnos DUOC UC</h1>
@@ -11,7 +11,7 @@ function consejosDUOC() {
         <div class="mt-4 text-light">
             <h3>Consejos de Usuarios</h3>
 
-            <div class="comentarios-scroll p-2" style="max-height: 400px; overflow-y: auto;">
+            <div class="comentarios-scroll p-2" >
 
                 <div class="comentario">
                     <strong>María P.</strong>
@@ -86,3 +86,5 @@ function consejosDUOC() {
             </div>
          
   ) }
+
+  export default consejosDUOC;

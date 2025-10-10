@@ -1,12 +1,12 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
-function comnunidad() {
+function comunidad() {
   return (
 
     <main class="h-[100dvh] grid grid-rows-[auto_1fr_auto]">
    
-    <div class="w-100 hero-section d-flex justify-content-center align-items-start pt-5"
-        style="background: url('assets/img/fondo/bakerysimpleinside.jpg') center/cover no-repeat">
+    <div class="w-100 hero-section d-flex justify-content-center align-items-start pt-5">
 
         <div class="col-md-8 col-lg-6 bg-dark bg-opacity-50 p-5 rounded text-center text-white ">
             <h1 class="mb-4 display-4 fw-bold  ">
@@ -19,7 +19,7 @@ function comnunidad() {
             <div class="d-grid gap-3 col-10 mx-auto mt-4">
                 <a href="https://butternutbakeryblog.com/" class="btn btn-color btn-lg fw-bold blog-btn">Bakery Blog</a>
                 <a href="https://www.duoc.cl/noticias/" class="btn btn-color btn-lg fw-bold noticias-btn">Noticias</a>
-                <a href="consejosDUOC.html" class="btn btn-color btn-lg fw-bold consejos-btn">Consejos Estudiantes DUOC</a>
+                <Link to="/consejosDuoc" href="consejosDUOC.html" class="btn btn-color btn-lg fw-bold consejos-btn">Consejos Estudiantes DUOC</Link>
                 <a href="https://www.recetasnestle.cl/categorias/pasteleria-chilena"
                     class="btn btn-color btn-lg fw-bold recetas-btn">Recetas</a>
             </div>
@@ -40,3 +40,5 @@ function comnunidad() {
    </main>
 
    ) }
+
+   export default comunidad;

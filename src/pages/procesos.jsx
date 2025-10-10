@@ -3,7 +3,7 @@ import React from "react";
 function procesos() {
   return (
  <div class="w-100"
-    style="background: url('assets/img/Sobre-nosotros/p_pastel.jpg') center/cover no-repeat; height: 100vh;">
+    >
  
   <div class="hero">
     <h1 class="text-dark"> Procesos</h1>
@@ -43,3 +43,5 @@ que celebran la vida, la tradición y la creatividad.</p>
 
 
 ) }
+
+export default procesos;
